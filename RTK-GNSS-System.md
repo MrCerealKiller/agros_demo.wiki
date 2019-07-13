@@ -2,7 +2,7 @@
 This project uses the u-blox ZED-F9P GNSS module mounted on the C099-F9P official development board. The ZED-F9P, with good RTCM corrections, will enter DGNSS mode and can achieve ~1cm accuracy.
 
 ### Note about Odin Chip
-The C099-F9P board also has a built-in Odin chip that is meant to be used for short-range comms; however, this was found to be overcomplicated and unreliable. Instead, the module now interfaces with an external long-range radio module to communicate RTCM correction data.
+The C099-F9P board also has a built-in Odin chip that is meant to be used for short-range comms; however, this was found to be overcomplicated and unreliable. Instead, the module now interfaces with [an external long-range radio module](https://github.com/MrCerealKiller/agros_demo/wiki/RFD-900x-Radio-Modems) to communicate RTCM correction data.
 
 # Setting Up a New Module
 _This all assumes a basic understanding of u-center. All these configurations are also possible through the command-line but would be much more cumbersome, so just use u-center, even if you simply uninstall it afterwards._
