@@ -1,6 +1,5 @@
 # Working with the RFD 900x Radio Modems
 
-### @brief
 The RFD 900x Radio Modems are a long-range wireless communications solution. They are replacing the built-in Odin chips to allow the [GNSS Modules](https://github.com/MrCerealKiller/agros_demo/wiki/RTK-GNSS-System) to communicate over a much longer distance. See the [rangecheck](#Rangecheck) for information on the out-of-the-box range.
 
 The user manual (at the time of writing) for the modems can be found [here](http://files.rfdesign.com.au/Files/documents/RFD900x%20DataSheet%20V1.1.pdf).
